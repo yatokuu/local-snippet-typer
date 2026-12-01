@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "Local Snippet Typer",
+  "version": "0.9.5",
+  "permissions": [
+    "storage"
+  ],
+  "browser_action": {
+    "default_title": "Edit snippets"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://leetcode.com/*",
+        "https://sqliteonline.com/*",
+        "https://www.programiz.com/python-programming/online-compiler/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}

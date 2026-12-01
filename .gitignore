@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+*.zip
+snippets.json
+saved-solutions.json
+*backup*.json
